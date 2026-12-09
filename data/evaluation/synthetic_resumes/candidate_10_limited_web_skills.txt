@@ -1,0 +1,4 @@
+TECHNICAL SKILLS
+- Languages: HTML, CSS, JavaScript
+PROJECTS
+- Created a static portfolio page using HTML and CSS.

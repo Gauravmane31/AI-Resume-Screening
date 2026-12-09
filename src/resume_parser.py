@@ -1,0 +1,78 @@
+
+import logging
+import re
+from pathlib import Path
+from typing import BinaryIO
+
+import pdfplumber
+
+logger = logging.getLogger(__name__)
+_KEEP_HYPHENATED_LINE_WORDS = {
+    "back-end",
+    "cross-functional",
+    "deep-learning",
+    "front-end",
+    "full-stack",
+    "machine-learning",
+    "object-oriented",
+    "real-time",
+    "scikit-learn",
+    "ats-oriented",
+}
+
+
+def normalize_resume_text(text: str) -> str:
+    """Normalize PDF layout artifacts while retaining section and bullet lines."""
+    if not isinstance(text, str):
+        raise TypeError("Resume text must be a string.")
+
+    text = (
+        text.replace("\r\n", "\n")
+        .replace("\r", "\n")
+        .replace("\u00a0", " ")
+        .replace("\u00ad", "")
+        .replace("\ufeff", "")
+    )
+
+    def normalize_hyphenated_break(match: re.Match[str]) -> str:
+        left, right = match.groups()
+        joined_word = f"{left}-{right}"
+        if joined_word.casefold() in _KEEP_HYPHENATED_LINE_WORDS:
+            return joined_word
+        return left + right
+
+    text = re.sub(
+        r"([^\W\d_]+)-[ \t]*\n[ \t]*([^\W\d_]+)",
+        normalize_hyphenated_break,
+        text,
+    )
+    text = re.sub(r"(?m)^[ \t]*[•▪●◦‣∙·◆]\s*", "- ", text)
+
+    lines = [re.sub(r"[ \t]+", " ", line).strip() for line in text.split("\n")]
+    normalized_lines = []
+    previous_line_was_blank = False
+    for line in lines:
+        if not line:
+            if normalized_lines and not previous_line_was_blank:
+                normalized_lines.append("")
+            previous_line_was_blank = True
+            continue
+        normalized_lines.append(line)
+        previous_line_was_blank = False
+
+    return "\n".join(normalized_lines).strip()
+
+
+def extract_resume_text(pdf_path: str | Path | BinaryIO) -> str:
+    """Extract text from every page of a PDF path or open binary file."""
+    try:
+        with pdfplumber.open(pdf_path) as pdf:
+            page_texts = [
+                page_text
+                for page in pdf.pages
+                if (page_text := page.extract_text(x_tolerance=1))
+            ]
+        return normalize_resume_text("\n".join(page_texts))
+    except Exception:
+        logger.exception("Could not read resume PDF")
+        return ""

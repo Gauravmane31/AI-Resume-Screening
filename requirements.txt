@@ -1,0 +1,7 @@
+pdfplumber
+numpy
+pandas
+scikit-learn
+streamlit
+pytest
+matplotlib

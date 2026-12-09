@@ -1,0 +1,7 @@
+TECHNICAL SKILLS
+- Languages: Python, SQL
+- Frameworks: Django, FastAPI
+- Tools: Git, Linux, Docker, AWS
+- Databases: PostgreSQL
+PROJECTS
+- Built a Django inventory service backed by PostgreSQL and deployed it with Docker on AWS.

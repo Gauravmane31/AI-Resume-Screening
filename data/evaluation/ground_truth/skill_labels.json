@@ -1,0 +1,20 @@
+{
+  "labeling_method": "Manually assigned from direct inspection of each synthetic resume text. Labels represent exact canonical skills literally present in the resume, not skills inferred by the extractor.",
+  "labels": {
+    "candidate_01_python_developer": ["Python", "SQL", "Django", "FastAPI", "Git", "Linux", "Docker", "AWS", "PostgreSQL"],
+    "candidate_02_java_developer": ["Java", "SQL", "PostgreSQL", "Git", "Linux", "Docker"],
+    "candidate_03_frontend_developer": ["JavaScript", "TypeScript", "React", "HTML", "CSS", "Git"],
+    "candidate_04_backend_developer": ["Python", "JavaScript", "Node.js", "Express.js", "MongoDB", "SQL", "Docker", "AWS"],
+    "candidate_05_data_analyst": ["Python", "SQL", "Pandas", "NumPy", "Matplotlib", "Seaborn", "PostgreSQL"],
+    "candidate_06_machine_learning_intern": ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "Scikit-learn", "Pandas", "NumPy"],
+    "candidate_07_full_stack_developer": ["JavaScript", "TypeScript", "React", "Node.js", "Express.js", "PostgreSQL", "Git", "Docker"],
+    "candidate_08_database_developer": ["SQL", "Python", "Oracle", "PostgreSQL", "MySQL", "Linux"],
+    "candidate_09_mixed_skills": ["Python", "JavaScript", "Java", "SQL", "React", "Django", "PostgreSQL", "Git", "Docker"],
+    "candidate_10_limited_web_skills": ["HTML", "CSS", "JavaScript"],
+    "candidate_11_cpp_systems_developer": ["C++", "C", "Linux", "Git", "Docker", "SQL"],
+    "candidate_12_java_web_developer": ["Java", "SQL", "Django", "PostgreSQL", "AWS", "Git"],
+    "candidate_13_nlp_intern": ["Python", "Natural Language Processing", "Machine Learning", "TensorFlow", "Scikit-learn"],
+    "candidate_14_cloud_backend_developer": ["Go", "Python", "AWS", "Docker", "Linux", "Git", "PostgreSQL"],
+    "candidate_15_limited_data_skills": ["SQL", "MySQL"]
+  }
+}

@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: Java, SQL
+- Databases: PostgreSQL
+- Tools: Git, Linux, Docker
+PROJECTS
+- Developed a Java order processing service with PostgreSQL persistence and Docker packaging.

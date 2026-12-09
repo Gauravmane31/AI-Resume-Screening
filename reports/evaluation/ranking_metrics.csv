@@ -1,0 +1,6 @@
+job_description,first_relevant_rank,reciprocal_rank,ndcg_at_5,precision_at_5
+data_analyst,1,1.0,1.0,1.0
+frontend_developer,1,1.0,0.9641175064768847,1.0
+java_developer,1,1.0,0.9718325508225517,0.8
+machine_learning_intern,1,1.0,1.0,1.0
+python_developer,1,1.0,0.7924159951746785,0.8

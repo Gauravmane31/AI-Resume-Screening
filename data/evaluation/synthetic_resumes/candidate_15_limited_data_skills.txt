@@ -1,0 +1,5 @@
+TECHNICAL SKILLS
+- Languages: SQL
+- Databases: MySQL
+PROJECTS
+- Wrote SQL queries for a small inventory report.

@@ -1,0 +1,877 @@
+{
+  "dataset_size": {
+    "candidate_jd_pairs": 75,
+    "job_descriptions": 5,
+    "resumes": 15,
+    "skill_labels": 96
+  },
+  "ground_truth_method": {
+    "ranking": "Manually assigned ordinal relevance labels for each synthetic candidate and evaluation JD, based on the described role fit and resume evidence. 0=not relevant, 1=limited, 2=good, 3=strong. Labels were assigned independently of the matcher scores.",
+    "skills": "Manually assigned from direct inspection of each synthetic resume text. Labels represent exact canonical skills literally present in the resume, not skills inferred by the extractor."
+  },
+  "limitations": [
+    "The dataset is small, synthetic, and intentionally constructed; its scores do not estimate real-world hiring or resume-screening accuracy.",
+    "Skill labels represent manually reviewed literal mentions and do not assess proficiency, context quality, or skill equivalence.",
+    "Ranking labels are subjective ordinal judgments for these synthetic profiles and job descriptions; other reviewers may label relevance differently.",
+    "MRR considers only the first relevant candidate, NDCG uses graded labels and position discounts, and Precision@K treats every positive relevance grade as relevant.",
+    "The current benchmark evaluates the existing ranking order; it does not establish that the 70/30 score is calibrated or fair."
+  ],
+  "ranking_evaluation": {
+    "mean_ndcg": {
+      "ndcg_at_1": 1.0,
+      "ndcg_at_3": 0.9554656544886736,
+      "ndcg_at_5": 0.945673210494823
+    },
+    "mean_precision_at_k": {
+      "precision_at_1": 1.0,
+      "precision_at_3": 0.9333333333333333,
+      "precision_at_5": 0.9199999999999999
+    },
+    "mean_reciprocal_rank": 1.0,
+    "per_query": {
+      "data_analyst": {
+        "first_relevant_rank": 1,
+        "ndcg_at_1": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "ranking": [
+          "candidate_05_data_analyst",
+          "candidate_06_machine_learning_intern",
+          "candidate_08_database_developer",
+          "candidate_09_mixed_skills",
+          "candidate_01_python_developer",
+          "candidate_04_backend_developer",
+          "candidate_15_limited_data_skills",
+          "candidate_02_java_developer",
+          "candidate_12_java_web_developer",
+          "candidate_13_nlp_intern",
+          "candidate_14_cloud_backend_developer",
+          "candidate_11_cpp_systems_developer",
+          "candidate_10_limited_web_skills",
+          "candidate_07_full_stack_developer",
+          "candidate_03_frontend_developer"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      "frontend_developer": {
+        "first_relevant_rank": 1,
+        "ndcg_at_1": 1.0,
+        "ndcg_at_3": 0.9594535145926796,
+        "ndcg_at_5": 0.9641175064768847,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "ranking": [
+          "candidate_03_frontend_developer",
+          "candidate_10_limited_web_skills",
+          "candidate_07_full_stack_developer",
+          "candidate_09_mixed_skills",
+          "candidate_04_backend_developer",
+          "candidate_15_limited_data_skills",
+          "candidate_02_java_developer",
+          "candidate_14_cloud_backend_developer",
+          "candidate_12_java_web_developer",
+          "candidate_11_cpp_systems_developer",
+          "candidate_08_database_developer",
+          "candidate_01_python_developer",
+          "candidate_05_data_analyst",
+          "candidate_13_nlp_intern",
+          "candidate_06_machine_learning_intern"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      "java_developer": {
+        "first_relevant_rank": 1,
+        "ndcg_at_1": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 0.9718325508225517,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 0.8,
+        "ranking": [
+          "candidate_02_java_developer",
+          "candidate_09_mixed_skills",
+          "candidate_12_java_web_developer",
+          "candidate_01_python_developer",
+          "candidate_14_cloud_backend_developer",
+          "candidate_08_database_developer",
+          "candidate_07_full_stack_developer",
+          "candidate_11_cpp_systems_developer",
+          "candidate_04_backend_developer",
+          "candidate_05_data_analyst",
+          "candidate_15_limited_data_skills",
+          "candidate_10_limited_web_skills",
+          "candidate_03_frontend_developer",
+          "candidate_13_nlp_intern",
+          "candidate_06_machine_learning_intern"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      "machine_learning_intern": {
+        "first_relevant_rank": 1,
+        "ndcg_at_1": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0,
+        "precision_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "precision_at_5": 1.0,
+        "ranking": [
+          "candidate_06_machine_learning_intern",
+          "candidate_13_nlp_intern",
+          "candidate_01_python_developer",
+          "candidate_05_data_analyst",
+          "candidate_04_backend_developer",
+          "candidate_09_mixed_skills",
+          "candidate_14_cloud_backend_developer",
+          "candidate_08_database_developer",
+          "candidate_02_java_developer",
+          "candidate_07_full_stack_developer",
+          "candidate_03_frontend_developer",
+          "candidate_10_limited_web_skills",
+          "candidate_12_java_web_developer",
+          "candidate_15_limited_data_skills",
+          "candidate_11_cpp_systems_developer"
+        ],
+        "reciprocal_rank": 1.0
+      },
+      "python_developer": {
+        "first_relevant_rank": 1,
+        "ndcg_at_1": 1.0,
+        "ndcg_at_3": 0.8178747578506881,
+        "ndcg_at_5": 0.7924159951746785,
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.6666666666666666,
+        "precision_at_5": 0.8,
+        "ranking": [
+          "candidate_01_python_developer",
+          "candidate_12_java_web_developer",
+          "candidate_09_mixed_skills",
+          "candidate_04_backend_developer",
+          "candidate_14_cloud_backend_developer",
+          "candidate_08_database_developer",
+          "candidate_05_data_analyst",
+          "candidate_15_limited_data_skills",
+          "candidate_02_java_developer",
+          "candidate_13_nlp_intern",
+          "candidate_06_machine_learning_intern",
+          "candidate_11_cpp_systems_developer",
+          "candidate_10_limited_web_skills",
+          "candidate_07_full_stack_developer",
+          "candidate_03_frontend_developer"
+        ],
+        "reciprocal_rank": 1.0
+      }
+    }
+  },
+  "relevance_labels": {
+    "data_analyst": {
+      "candidate_01_python_developer": 1,
+      "candidate_02_java_developer": 1,
+      "candidate_03_frontend_developer": 0,
+      "candidate_04_backend_developer": 1,
+      "candidate_05_data_analyst": 3,
+      "candidate_06_machine_learning_intern": 2,
+      "candidate_07_full_stack_developer": 0,
+      "candidate_08_database_developer": 2,
+      "candidate_09_mixed_skills": 1,
+      "candidate_10_limited_web_skills": 0,
+      "candidate_11_cpp_systems_developer": 1,
+      "candidate_12_java_web_developer": 0,
+      "candidate_13_nlp_intern": 1,
+      "candidate_14_cloud_backend_developer": 0,
+      "candidate_15_limited_data_skills": 1
+    },
+    "frontend_developer": {
+      "candidate_01_python_developer": 0,
+      "candidate_02_java_developer": 0,
+      "candidate_03_frontend_developer": 3,
+      "candidate_04_backend_developer": 1,
+      "candidate_05_data_analyst": 0,
+      "candidate_06_machine_learning_intern": 0,
+      "candidate_07_full_stack_developer": 3,
+      "candidate_08_database_developer": 0,
+      "candidate_09_mixed_skills": 2,
+      "candidate_10_limited_web_skills": 2,
+      "candidate_11_cpp_systems_developer": 0,
+      "candidate_12_java_web_developer": 0,
+      "candidate_13_nlp_intern": 0,
+      "candidate_14_cloud_backend_developer": 0,
+      "candidate_15_limited_data_skills": 0
+    },
+    "java_developer": {
+      "candidate_01_python_developer": 1,
+      "candidate_02_java_developer": 3,
+      "candidate_03_frontend_developer": 0,
+      "candidate_04_backend_developer": 1,
+      "candidate_05_data_analyst": 1,
+      "candidate_06_machine_learning_intern": 0,
+      "candidate_07_full_stack_developer": 0,
+      "candidate_08_database_developer": 1,
+      "candidate_09_mixed_skills": 3,
+      "candidate_10_limited_web_skills": 0,
+      "candidate_11_cpp_systems_developer": 1,
+      "candidate_12_java_web_developer": 2,
+      "candidate_13_nlp_intern": 0,
+      "candidate_14_cloud_backend_developer": 0,
+      "candidate_15_limited_data_skills": 0
+    },
+    "machine_learning_intern": {
+      "candidate_01_python_developer": 1,
+      "candidate_02_java_developer": 0,
+      "candidate_03_frontend_developer": 0,
+      "candidate_04_backend_developer": 1,
+      "candidate_05_data_analyst": 1,
+      "candidate_06_machine_learning_intern": 3,
+      "candidate_07_full_stack_developer": 0,
+      "candidate_08_database_developer": 0,
+      "candidate_09_mixed_skills": 1,
+      "candidate_10_limited_web_skills": 0,
+      "candidate_11_cpp_systems_developer": 0,
+      "candidate_12_java_web_developer": 0,
+      "candidate_13_nlp_intern": 2,
+      "candidate_14_cloud_backend_developer": 0,
+      "candidate_15_limited_data_skills": 0
+    },
+    "python_developer": {
+      "candidate_01_python_developer": 3,
+      "candidate_02_java_developer": 0,
+      "candidate_03_frontend_developer": 0,
+      "candidate_04_backend_developer": 2,
+      "candidate_05_data_analyst": 2,
+      "candidate_06_machine_learning_intern": 2,
+      "candidate_07_full_stack_developer": 0,
+      "candidate_08_database_developer": 1,
+      "candidate_09_mixed_skills": 2,
+      "candidate_10_limited_web_skills": 0,
+      "candidate_11_cpp_systems_developer": 0,
+      "candidate_12_java_web_developer": 0,
+      "candidate_13_nlp_intern": 2,
+      "candidate_14_cloud_backend_developer": 1,
+      "candidate_15_limited_data_skills": 0
+    }
+  },
+  "skill_evaluation": {
+    "by_category": {
+      "Data Science and Machine Learning": {
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 15
+      },
+      "Databases": {
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 21
+      },
+      "Programming Languages": {
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 21
+      },
+      "Tools and Platforms": {
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 24
+      },
+      "Web Development": {
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "true_positives": 15
+      }
+    },
+    "counts": {
+      "false_negatives": 0,
+      "false_positives": 0,
+      "true_positives": 96
+    },
+    "macro_average": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "micro_average": {
+      "f1": 1.0,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "true_positives": 96
+    },
+    "most_frequent_false_negatives": [],
+    "most_frequent_false_positives": [],
+    "per_resume_errors": {
+      "candidate_01_python_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "AWS",
+          "Django",
+          "Docker",
+          "FastAPI",
+          "Git",
+          "Linux",
+          "PostgreSQL",
+          "Python",
+          "SQL"
+        ]
+      },
+      "candidate_02_java_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Docker",
+          "Git",
+          "Java",
+          "Linux",
+          "PostgreSQL",
+          "SQL"
+        ]
+      },
+      "candidate_03_frontend_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "CSS",
+          "Git",
+          "HTML",
+          "JavaScript",
+          "React",
+          "TypeScript"
+        ]
+      },
+      "candidate_04_backend_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "AWS",
+          "Docker",
+          "Express.js",
+          "JavaScript",
+          "MongoDB",
+          "Node.js",
+          "Python",
+          "SQL"
+        ]
+      },
+      "candidate_05_data_analyst": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Matplotlib",
+          "NumPy",
+          "Pandas",
+          "PostgreSQL",
+          "Python",
+          "SQL",
+          "Seaborn"
+        ]
+      },
+      "candidate_06_machine_learning_intern": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Deep Learning",
+          "Machine Learning",
+          "NumPy",
+          "Pandas",
+          "PyTorch",
+          "Python",
+          "Scikit-learn",
+          "TensorFlow"
+        ]
+      },
+      "candidate_07_full_stack_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Docker",
+          "Express.js",
+          "Git",
+          "JavaScript",
+          "Node.js",
+          "PostgreSQL",
+          "React",
+          "TypeScript"
+        ]
+      },
+      "candidate_08_database_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Linux",
+          "MySQL",
+          "Oracle",
+          "PostgreSQL",
+          "Python",
+          "SQL"
+        ]
+      },
+      "candidate_09_mixed_skills": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Django",
+          "Docker",
+          "Git",
+          "Java",
+          "JavaScript",
+          "PostgreSQL",
+          "Python",
+          "React",
+          "SQL"
+        ]
+      },
+      "candidate_10_limited_web_skills": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "CSS",
+          "HTML",
+          "JavaScript"
+        ]
+      },
+      "candidate_11_cpp_systems_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "C",
+          "C++",
+          "Docker",
+          "Git",
+          "Linux",
+          "SQL"
+        ]
+      },
+      "candidate_12_java_web_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "AWS",
+          "Django",
+          "Git",
+          "Java",
+          "PostgreSQL",
+          "SQL"
+        ]
+      },
+      "candidate_13_nlp_intern": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "Machine Learning",
+          "Natural Language Processing",
+          "Python",
+          "Scikit-learn",
+          "TensorFlow"
+        ]
+      },
+      "candidate_14_cloud_backend_developer": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "AWS",
+          "Docker",
+          "Git",
+          "Go",
+          "Linux",
+          "PostgreSQL",
+          "Python"
+        ]
+      },
+      "candidate_15_limited_data_skills": {
+        "false_negatives": [],
+        "false_positives": [],
+        "true_positives": [
+          "MySQL",
+          "SQL"
+        ]
+      }
+    },
+    "per_skill": {
+      "AWS": {
+        "category": "Tools and Platforms",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 4,
+        "precision": 1.0,
+        "predicted_support": 4,
+        "recall": 1.0,
+        "true_positives": 4
+      },
+      "C": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "C++": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "CSS": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "Deep Learning": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "Django": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 3,
+        "precision": 1.0,
+        "predicted_support": 3,
+        "recall": 1.0,
+        "true_positives": 3
+      },
+      "Docker": {
+        "category": "Tools and Platforms",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 7,
+        "precision": 1.0,
+        "predicted_support": 7,
+        "recall": 1.0,
+        "true_positives": 7
+      },
+      "Express.js": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "FastAPI": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "Git": {
+        "category": "Tools and Platforms",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 8,
+        "precision": 1.0,
+        "predicted_support": 8,
+        "recall": 1.0,
+        "true_positives": 8
+      },
+      "Go": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "HTML": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "Java": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 3,
+        "precision": 1.0,
+        "predicted_support": 3,
+        "recall": 1.0,
+        "true_positives": 3
+      },
+      "JavaScript": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 5,
+        "precision": 1.0,
+        "predicted_support": 5,
+        "recall": 1.0,
+        "true_positives": 5
+      },
+      "Linux": {
+        "category": "Tools and Platforms",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 5,
+        "precision": 1.0,
+        "predicted_support": 5,
+        "recall": 1.0,
+        "true_positives": 5
+      },
+      "Machine Learning": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "Matplotlib": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "MongoDB": {
+        "category": "Databases",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "MySQL": {
+        "category": "Databases",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "Natural Language Processing": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "Node.js": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "NumPy": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "Oracle": {
+        "category": "Databases",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "Pandas": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "PostgreSQL": {
+        "category": "Databases",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 8,
+        "precision": 1.0,
+        "predicted_support": 8,
+        "recall": 1.0,
+        "true_positives": 8
+      },
+      "PyTorch": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "Python": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 8,
+        "precision": 1.0,
+        "predicted_support": 8,
+        "recall": 1.0,
+        "true_positives": 8
+      },
+      "React": {
+        "category": "Web Development",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 3,
+        "precision": 1.0,
+        "predicted_support": 3,
+        "recall": 1.0,
+        "true_positives": 3
+      },
+      "SQL": {
+        "category": "Databases",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 9,
+        "precision": 1.0,
+        "predicted_support": 9,
+        "recall": 1.0,
+        "true_positives": 9
+      },
+      "Scikit-learn": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "Seaborn": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 1,
+        "precision": 1.0,
+        "predicted_support": 1,
+        "recall": 1.0,
+        "true_positives": 1
+      },
+      "TensorFlow": {
+        "category": "Data Science and Machine Learning",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      },
+      "TypeScript": {
+        "category": "Programming Languages",
+        "f1": 1.0,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "gold_support": 2,
+        "precision": 1.0,
+        "predicted_support": 2,
+        "recall": 1.0,
+        "true_positives": 2
+      }
+    }
+  },
+  "version_comparison": {
+    "reason": "No Version 1.0 implementation or Git history is available in this workspace.",
+    "version_1_0_available": false
+  }
+}

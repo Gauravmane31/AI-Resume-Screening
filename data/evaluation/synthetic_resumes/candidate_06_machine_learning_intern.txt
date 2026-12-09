@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: Python
+- Machine Learning: Machine Learning, Deep Learning
+- Libraries: TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy
+PROJECTS
+- Trained a TensorFlow model and evaluated it using Scikit-learn.

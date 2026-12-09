@@ -1,0 +1,7 @@
+TECHNICAL SKILLS
+- Languages: Python, JavaScript, Java, SQL
+- Frameworks: React, Django
+- Databases: PostgreSQL
+- Tools: Git, Docker
+PROJECTS
+- Connected a React interface to a Django API and stored records in PostgreSQL.

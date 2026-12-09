@@ -1,0 +1,2 @@
+Required Skills: Java, SQL, PostgreSQL, Docker
+The role develops database-backed services.

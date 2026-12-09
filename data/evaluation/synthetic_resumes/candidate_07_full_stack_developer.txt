@@ -1,0 +1,7 @@
+TECHNICAL SKILLS
+- Languages: JavaScript, TypeScript
+- Frameworks: React, Node.js, Express.js
+- Databases: PostgreSQL
+- Tools: Git, Docker
+PROJECTS
+- Delivered a full-stack booking application with React and Express.js.

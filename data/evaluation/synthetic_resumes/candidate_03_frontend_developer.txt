@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: JavaScript, TypeScript
+- Frameworks: React, HTML, CSS
+- Tools: Git
+PROJECTS
+- Built an accessible React dashboard with JavaScript and TypeScript.

@@ -1,0 +1,2 @@
+Required Skills: JavaScript, React, HTML, CSS
+The role builds accessible browser interfaces.

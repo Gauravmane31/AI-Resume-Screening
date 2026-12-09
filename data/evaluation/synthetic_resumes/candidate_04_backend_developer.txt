@@ -1,0 +1,7 @@
+TECHNICAL SKILLS
+- Languages: Python, JavaScript
+- Frameworks: Node.js, Express.js
+- Databases: MongoDB, SQL
+- Tools: Docker, AWS
+PROJECTS
+- Created REST APIs with Node.js and Express.js backed by MongoDB.

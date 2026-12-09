@@ -1,0 +1,2 @@
+Required Skills: Python, SQL, Pandas, NumPy
+The role prepares datasets and communicates analysis through visualizations.

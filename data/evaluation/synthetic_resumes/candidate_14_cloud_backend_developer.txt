@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: Go, Python
+- Tools: AWS, Docker, Linux, Git
+- Databases: PostgreSQL
+PROJECTS
+- Deployed Go services in Docker containers on AWS.

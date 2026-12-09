@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: C++, C
+- Tools: Linux, Git, Docker
+- Databases: SQL
+PROJECTS
+- Implemented a command-line log processor in C++ for Linux.

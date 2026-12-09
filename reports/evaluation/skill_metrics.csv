@@ -1,0 +1,34 @@
+skill,category,true_positives,false_positives,false_negatives,precision,recall,f1,gold_support,predicted_support
+AWS,Tools and Platforms,4,0,0,1.0,1.0,1.0,4,4
+C,Programming Languages,1,0,0,1.0,1.0,1.0,1,1
+C++,Programming Languages,1,0,0,1.0,1.0,1.0,1,1
+CSS,Web Development,2,0,0,1.0,1.0,1.0,2,2
+Deep Learning,Data Science and Machine Learning,1,0,0,1.0,1.0,1.0,1,1
+Django,Web Development,3,0,0,1.0,1.0,1.0,3,3
+Docker,Tools and Platforms,7,0,0,1.0,1.0,1.0,7,7
+Express.js,Web Development,2,0,0,1.0,1.0,1.0,2,2
+FastAPI,Web Development,1,0,0,1.0,1.0,1.0,1,1
+Git,Tools and Platforms,8,0,0,1.0,1.0,1.0,8,8
+Go,Programming Languages,1,0,0,1.0,1.0,1.0,1,1
+HTML,Web Development,2,0,0,1.0,1.0,1.0,2,2
+Java,Programming Languages,3,0,0,1.0,1.0,1.0,3,3
+JavaScript,Programming Languages,5,0,0,1.0,1.0,1.0,5,5
+Linux,Tools and Platforms,5,0,0,1.0,1.0,1.0,5,5
+Machine Learning,Data Science and Machine Learning,2,0,0,1.0,1.0,1.0,2,2
+Matplotlib,Data Science and Machine Learning,1,0,0,1.0,1.0,1.0,1,1
+MongoDB,Databases,1,0,0,1.0,1.0,1.0,1,1
+MySQL,Databases,2,0,0,1.0,1.0,1.0,2,2
+Natural Language Processing,Data Science and Machine Learning,1,0,0,1.0,1.0,1.0,1,1
+Node.js,Web Development,2,0,0,1.0,1.0,1.0,2,2
+NumPy,Data Science and Machine Learning,2,0,0,1.0,1.0,1.0,2,2
+Oracle,Databases,1,0,0,1.0,1.0,1.0,1,1
+Pandas,Data Science and Machine Learning,2,0,0,1.0,1.0,1.0,2,2
+PostgreSQL,Databases,8,0,0,1.0,1.0,1.0,8,8
+PyTorch,Data Science and Machine Learning,1,0,0,1.0,1.0,1.0,1,1
+Python,Programming Languages,8,0,0,1.0,1.0,1.0,8,8
+React,Web Development,3,0,0,1.0,1.0,1.0,3,3
+SQL,Databases,9,0,0,1.0,1.0,1.0,9,9
+Scikit-learn,Data Science and Machine Learning,2,0,0,1.0,1.0,1.0,2,2
+Seaborn,Data Science and Machine Learning,1,0,0,1.0,1.0,1.0,1,1
+TensorFlow,Data Science and Machine Learning,2,0,0,1.0,1.0,1.0,2,2
+TypeScript,Programming Languages,2,0,0,1.0,1.0,1.0,2,2

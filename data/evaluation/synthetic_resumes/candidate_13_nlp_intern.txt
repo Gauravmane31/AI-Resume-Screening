@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: Python
+- Data Science: Natural Language Processing, Machine Learning
+- Libraries: TensorFlow, Scikit-learn
+PROJECTS
+- Classified short text with a TensorFlow model and Scikit-learn.

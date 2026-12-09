@@ -1,0 +1,2 @@
+Required Skills: Python, Machine Learning, TensorFlow, Scikit-learn
+The role experiments with model training and evaluation.

@@ -1,0 +1,2 @@
+Required Skills: Python, Django, SQL, AWS
+The role builds backend services and deploys them to cloud infrastructure.

@@ -1,0 +1,6 @@
+TECHNICAL SKILLS
+- Languages: SQL, Python
+- Databases: Oracle, PostgreSQL, MySQL
+- Tools: Linux
+PROJECTS
+- Migrated reporting tables from Oracle to PostgreSQL using SQL scripts.

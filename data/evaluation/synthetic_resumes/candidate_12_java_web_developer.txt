@@ -1,0 +1,7 @@
+TECHNICAL SKILLS
+- Languages: Java, SQL
+- Frameworks: Django
+- Databases: PostgreSQL
+- Tools: AWS, Git
+PROJECTS
+- Deployed a Java web service to AWS and stored application data in PostgreSQL.

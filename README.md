@@ -199,3 +199,41 @@ The tests use synthetic text and PDF data only.
 - TF-IDF and skill-overlap scores are heuristics. They do not measure skill
   proficiency, job performance, or candidate suitability.
 - The application is not a substitute for a structured, fair human review.
+
+## Version 1.3 improvement overview
+
+The application now provides a dashboard, dedicated screening and comparison
+views, synthetic evaluation analytics, and an About/System Information view.
+A visible Light/Dark theme selector updates the application and chart styles.
+Results remain available within the Streamlit session and can be exported as
+CSV from the screening and comparison views.
+
+PDF batch processing now validates file signatures and configured size limits,
+skips unreadable PDFs individually, and detects duplicate resume content.
+Repeated unchanged PDF extraction is cached in memory for at most eight
+items. Cache entries contain extracted text only in process memory and are not
+written to disk or application logs.
+
+Set the optional per-file PDF size limit when launching the app:
+
+```bash
+RESUME_MAX_FILE_BYTES=10485760 .venv/bin/python -m streamlit run app.py
+```
+
+## Application workflow
+
+1. Open **Resume Screening**.
+2. Paste or upload a job description.
+3. Upload one or more PDF resumes.
+4. Select **Analyze resumes**.
+5. Review ranked cards, evidence, missing skills, and the exported CSV.
+
+The 70% TF-IDF plus 30% exact skill match formula is unchanged.
+
+## Improvement reports
+
+Detailed baseline and implementation evidence is available in:
+
+- `reports/improvement/baseline_report.md`
+- `reports/improvement/performance_comparison.md`
+- `reports/improvement/implementation_report.md`

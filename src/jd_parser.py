@@ -1,4 +1,5 @@
 import re
+from functools import lru_cache
 from typing import TypedDict
 
 from src.skill_extractor import (
@@ -174,6 +175,7 @@ def _is_bare_skill_list(text: str, skills: list[str]) -> bool:
     return bool(skills) and not remainder
 
 
+@lru_cache(maxsize=64)
 def analyze_job_description(jd_text: str) -> JobDescriptionAnalysis:
     """Extract skills and explicitly stated requirement context from a JD.
 

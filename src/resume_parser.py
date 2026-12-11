@@ -1,6 +1,9 @@
 
 import logging
 import re
+import hashlib
+from functools import lru_cache
+from io import BytesIO
 from pathlib import Path
 from typing import BinaryIO
 
@@ -65,6 +68,20 @@ def normalize_resume_text(text: str) -> str:
 
 def extract_resume_text(pdf_path: str | Path | BinaryIO) -> str:
     """Extract text from every page of a PDF path or open binary file."""
+    if hasattr(pdf_path, "read"):
+        try:
+            current_position = pdf_path.tell()
+            pdf_path.seek(0)
+            pdf_bytes = pdf_path.read()
+            pdf_path.seek(current_position)
+        except (AttributeError, OSError, TypeError, ValueError):
+            pdf_bytes = None
+        if pdf_bytes:
+            digest = hashlib.sha256(pdf_bytes).hexdigest()
+            cached = _extract_bytes_cached(digest, pdf_bytes)
+            if cached:
+                return cached
+
     try:
         with pdfplumber.open(pdf_path) as pdf:
             page_texts = [
@@ -76,3 +93,25 @@ def extract_resume_text(pdf_path: str | Path | BinaryIO) -> str:
     except Exception:
         logger.exception("Could not read resume PDF")
         return ""
+
+
+@lru_cache(maxsize=8)
+def _extract_bytes_cached(digest: str, pdf_bytes: bytes) -> str:
+    """Cache at most 8 unchanged PDF extractions for the lifetime of the process."""
+    del digest
+    try:
+        with pdfplumber.open(BytesIO(pdf_bytes)) as pdf:
+            page_texts = [
+                page_text
+                for page in pdf.pages
+                if (page_text := page.extract_text(x_tolerance=1))
+            ]
+        return normalize_resume_text("\n".join(page_texts))
+    except Exception:
+        logger.exception("Could not read resume PDF")
+        return ""
+
+
+def clear_resume_extraction_cache() -> None:
+    """Clear process-local resume text cache."""
+    _extract_bytes_cached.cache_clear()

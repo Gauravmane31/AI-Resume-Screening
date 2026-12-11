@@ -1,6 +1,10 @@
 from io import BytesIO
 
-from src.resume_parser import extract_resume_text, normalize_resume_text
+from src.resume_parser import (
+    clear_resume_extraction_cache,
+    extract_resume_text,
+    normalize_resume_text,
+)
 from src.skill_extractor import extract_skill_evidence
 
 
@@ -111,3 +115,15 @@ def test_extract_resume_text_separates_tightly_positioned_words() -> None:
         if item["evidence_category"] == "project_mentioned"
     }
     assert {"Java", "JavaScript", "Python", "C++"} <= project_skills
+
+
+def test_extraction_cache_can_be_cleared_and_returns_same_text() -> None:
+    clear_resume_extraction_cache()
+    pdf_file = _make_pdf(["Cached PDF text"])
+
+    first = extract_resume_text(pdf_file)
+    pdf_file.seek(0)
+    second = extract_resume_text(pdf_file)
+
+    assert first == second == "Cached PDF text"
+    clear_resume_extraction_cache()
